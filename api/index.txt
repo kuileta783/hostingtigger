@@ -1,0 +1,61 @@
+<?php
+// Configuration: Campaign IDs and corresponding redirect URLs
+$campaigns = [
+    '3086755' => 'https://www.cloudways.com/en/?id=1992365',
+    '3086756' => 'https://www.example.com/offer2',
+    '3086757' => 'https://www.example.com/offer3',
+    '3086758' => 'https://www.example.com/offer4',
+    '3086759' => 'https://www.example.com/offer5',
+];
+
+// Include redirection logic
+require 'red.php';
+
+// Check if redirection is triggered; if true, stop execution
+if (cpa_red($campaigns)) {
+    exit();
+}
+?>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <title>My Product Landing Page</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; margin: 0; padding: 20px; }
+        h1, h2 { color: #333; }
+        ul { list-style-type: disc; margin-left: 20px; }
+        .section { margin-bottom: 20px; }
+    </style>
+</head>
+<body>
+    <h1>Welcome to My Product Landing Page</h1>
+    <h2>Discover the Next Generation of Exciting Products</h2>
+    <p>Are you ready to experience the latest and greatest in innovative solutions? Look no further! I am proud to introduce a range of cutting-edge products designed to enhance your life and exceed your expectations. From smart gadgets to eco-friendly alternatives, I have everything you need to stay ahead of the curve.</p>
+
+    <div class="section">
+        <h3>Explore My Product Categories:</h3>
+        <ul>
+            <li><strong>Smart Home:</strong> Transform your living space with my state-of-the-art smart home devices. Control your lights, security systems, and appliances with ease, creating a connected and convenient home environment.</li>
+            <li><strong>Health & Fitness:</strong> Take charge of your well-being with my advanced health and fitness products. Monitor your activity, track your progress, and achieve your goals with the help of my smart wearables and fitness accessories.</li>
+            <li><strong>Eco-Friendly Solutions:</strong> Join the movement towards sustainability with my eco-friendly solutions. From energy-saving devices to reusable products, I offer a range of options to help you reduce your carbon footprint and make a positive impact on the environment.</li>
+            <li><strong>Cutting-Edge Electronics:</strong> Discover the latest in electronics with my high-performance devices. From smartphones to tablets, laptops to audio systems, my products are designed to deliver superior functionality and an immersive experience.</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h3>Why Choose Me?</h3>
+        <ul>
+            <li><strong>Quality and Reliability:</strong> I am committed to providing products of the highest quality. Each item has undergone rigorous testing to ensure durability, performance, and customer satisfaction.</li>
+            <li><strong>Innovation and Technology:</strong> I stay at the forefront of technological advancements, constantly seeking out the most innovative solutions to bring you products that enhance your daily life.</li>
+            <li><strong>Customer Satisfaction:</strong> Your satisfaction is my top priority. I offer exceptional customer service and a hassle-free return policy, ensuring that your experience with me is always positive.</li>
+        </ul>
+    </div>
+
+    <h2>Experience the Future Today!</h2>
+    <p>Shop now and be among the first to embrace the future of technology and convenience. Browse through my product catalog, read user reviews, and make informed decisions. Transform your life with my exceptional range of products. :)</p>
+</body>
+</html>
