@@ -16,14 +16,15 @@
 
 当用户访问以下链接时：
 ```
-https://your-domain.com/api/redirect?mn=3086755
+https://your-domain.com/redirect/3086755
 ```
 
 系统会：
 1. 检查 `mn` 参数是否为有效的活动ID
-2. 如果是有效ID，返回一个表单页面，自动提交POST请求
+2. 如果是有效ID，自动提交POST请求到 `/api/redirect`
 3. POST请求会将 `mn` 参数重复（变成 `30867553086755`）
 4. 系统识别重复参数，执行重定向到对应的URL
+5. **来路会显示为首页** `https://your-domain.com`
 
 ### 2. 配置活动
 
@@ -52,9 +53,10 @@ https://your-domain.com/landpage
 
 ## 测试
 
-1. 访问 `https://your-domain.com/api/redirect?mn=3086755`
+1. 访问 `https://your-domain.com/redirect/3086755`
 2. 应该会自动重定向到 `https://www.cloudways.com/en/?id=1992365`
-3. 访问 `https://your-domain.com/landpage` 查看着陆页面
+3. 来路会显示为 `https://your-domain.com`（首页）
+4. 访问 `https://your-domain.com/landpage` 查看着陆页面
 
 ## 注意事项
 
