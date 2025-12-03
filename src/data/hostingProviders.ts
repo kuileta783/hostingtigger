@@ -1,6 +1,32 @@
 export const hostingProviders = [
   {
     id: 1,
+    name: "IONOS",
+    logo: "https://ext.same-assets.com/394464187/1905853042.svg",
+    rating: 9.2,
+    ratingLabel: "Very Good",
+    specialOffer: "From $1.00/mo.",
+    affiliateLink: "https://aklam.io/wnCRbS",
+    features: [
+      "99.99% uptime",
+      "Scale up or down performance fast",
+      "Advanced security protection"
+    ],
+    pros: [
+      "Affordable plans",
+      "User-friendly interface",
+      "Exceptional customer support",
+      "Consistent reliability and performance"
+    ],
+    cons: [
+      "Limited advanced features",
+      "Price structure complexity"
+    ],
+    reviews: 30176,
+    trustpilot: true
+  },
+  {
+    id: 2,
     name: "Bluehost",
     logo: "https://ext.same-assets.com/394464187/1397850068.svg",
     rating: 9.9,
@@ -27,7 +53,7 @@ export const hostingProviders = [
     trustpilot: true
   },
   {
-    id: 2,
+    id: 3,
     name: "Cloudways",
     logo: "/cloudways-logo.png",
     rating: 9.6,
@@ -52,7 +78,7 @@ export const hostingProviders = [
     trustpilot: true
   },
   {
-    id: 3,
+    id: 4,
     name: "GoDaddy",
     logo: "https://ext.same-assets.com/394464187/1540425692.svg",
     rating: 9.7,
@@ -79,7 +105,7 @@ export const hostingProviders = [
     trustpilot: true
   },
   {
-    id: 4,
+    id: 5,
     name: "SiteGround",
     logo: "/siteground-logo.png",
     rating: 9.6,
@@ -106,7 +132,7 @@ export const hostingProviders = [
     trustpilot: true
   },
   {
-    id: 5,
+    id: 6,
     name: "Hostinger",
     logo: "https://ext.same-assets.com/394464187/1919371494.svg",
     rating: 9.5,
@@ -132,7 +158,7 @@ export const hostingProviders = [
     trustpilot: true
   },
   {
-    id: 6,
+    id: 7,
     name: "Wix",
     logo: "https://ext.same-assets.com/394464187/1957570600.svg",
     rating: 9.3,
@@ -155,32 +181,6 @@ export const hostingProviders = [
       "Limited customization with code"
     ],
     reviews: 24594,
-    trustpilot: true
-  },
-  {
-    id: 7,
-    name: "Ionos",
-    logo: "https://ext.same-assets.com/394464187/1905853042.svg",
-    rating: 9.2,
-    ratingLabel: "Very Good",
-    specialOffer: "From $1.00/mo.",
-    affiliateLink: "https://www.ionos.com/",
-    features: [
-      "99.99% uptime",
-      "Scale up or down performance fast",
-      "Advanced security protection"
-    ],
-    pros: [
-      "Affordable plans",
-      "User-friendly interface",
-      "Exceptional customer support",
-      "Consistent reliability and performance"
-    ],
-    cons: [
-      "Limited advanced features",
-      "Price structure complexity"
-    ],
-    reviews: 30176,
     trustpilot: true
   },
   {
