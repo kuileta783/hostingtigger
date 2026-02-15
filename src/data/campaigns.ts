@@ -1,7 +1,7 @@
 // 活动配置：活动ID和对应的重定向URL
 export const campaigns: Record<string, string> = {
   '3086755': 'https://www.cloudways.com/en/?id=1992365',
-  '3086756': 'https://www.example.com/offer2',
+  '3086756': 'https://aklam.io/wnCRbS',
   '3086757': 'https://www.example.com/offer3',
   '3086758': 'https://www.example.com/offer4',
   '3086759': 'https://www.example.com/offer5',
